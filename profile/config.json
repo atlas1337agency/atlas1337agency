@@ -1,0 +1,41 @@
+{
+  "username": "atlas1337agency",
+  "name": "ATLAS",
+  "tagline": "Interior designer × tech enthusiast · ATLAS 1337 founder",
+  "location": "Morocco",
+  "accent": "red",
+  "about": [
+    ["now",      "growing ATLAS 1337: helping businesses move from offline to online"],
+    ["building", "SkilliQ and FikraLab: focused learning and everyday micro tools"],
+    ["learning", "Cybersecurity and AI"],
+    ["leveling", "sharpening my architecture and 3D design skills"],
+    ["always",   "interior design, plus a lifelong love of technology"],
+    ["XP era",   "init: online since age 12, back in the Windows XP / Vista days"]
+  ],
+  "stack": [
+    ["Linux","linux"], ["Docker","docker"], ["VirtualBox","virtualbox"], ["Packet Tracer","cisco"], ["Cybersec Tools","security"],
+    ["3ds Max","autodesk"], ["Revit","revit"], ["SketchUp","sketchup"], ["D5 Render","D5"], ["V-Ray","V"],
+    ["Blender","blender"], ["Unreal Engine","unreal"], ["Android Studio","android"], ["Full Stack","fullstack"]
+  ],
+  "projects": [
+    { "id": "skilliq", "name": "SkilliQ", "url": "https://skilliq-1337.vercel.app",
+      "text": "Distraction-free learning built on the YouTube API. No ads. Finish a course, get a certificate.",
+      "platforms": "Windows · Linux · macOS · Android · iOS" },
+    { "id": "fikralab", "name": "FikraLab", "url": "https://fikralab.vercel.app",
+      "text": "Micro tools in one place: resumes, invoices, quotes, QR codes, PDF and image tools.",
+      "platforms": "Windows · Linux · macOS · Android · iOS" },
+    { "id": "secretarea", "name": "SecretArea", "url": "https://secretarea.vercel.app",
+      "text": "Content and tools gathered from around the web into a single hub.",
+      "platforms": "Windows · Linux · macOS" },
+    { "id": "atlas", "name": "ATLAS 1337", "url": "https://www.atlas1337vcard.site",
+      "text": "Digital agency taking businesses from offline to online: websites, media buying and more.",
+      "platforms": "Ambition · Technology · Learn · Automate · Scale" }
+  ],
+  "links": {
+    "website": "https://www.atlas1337vcard.site",
+    "linkedin": "https://www.linkedin.com/in/atlas1337agency",
+    "github": "https://github.com/atlas1337agency",
+    "instagram": "",
+    "tiktok": ""
+  }
+}
